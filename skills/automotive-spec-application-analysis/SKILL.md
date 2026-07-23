@@ -33,6 +33,30 @@ Provide an editable Excel grouped report rather than a separate workbook per
 issue. Group repeated issues by their shared symptom, component, condition, or
 candidate criterion, and leave reviewer decisions editable.
 
+## Excel report generation
+
+Before generating the workbook, read
+[the Excel report schema](references/excel-report-schema.md) and create the
+five sheets `요약`, `문제-스펙 적용맵`, `우선순위 군집`, `검토-승인`, and
+`패턴 분석` in that order.
+
+- Use the schema's required columns without renaming or omitting them.
+- Format every populated data range as a filterable Excel table and freeze the
+  header row on every data sheet.
+- Assign every issue a stable, unique `Issue ID`. Reuse that ID only for rows
+  about the same issue, including its ranked candidates and reviewer feedback.
+- Put the page/section citation in every `Evidence` cell as well as in the
+  separate `Section` and `Page` columns.
+- Keep `Reviewer decision`, `Final disposition`, `Decision reason`, `Reviewer
+  note`, `Ticket link`, and `Review date` cells editable. Do not protect,
+  formula-fill, or pre-approve them; use data validation for categorical
+  reviewer decisions when supported.
+- Do not include full confidential source text in the workbook unless the user
+  explicitly authorizes it. Use only the minimum evidence excerpt needed for
+  review, together with its citation.
+- Derive summary and pattern metrics with formulas from the data sheets when
+  supported so that reviewer edits flow through to the report.
+
 ## Evidence-first workflow
 
 1. Inventory every PDF by document number and revision; prefer the newest
