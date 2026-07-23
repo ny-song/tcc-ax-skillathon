@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automotive Spec Analyst"
+  short_description: "Map defects to applicable specification evidence."
+  default_prompt: "Use $automotive-spec-application-analysis to map these defect symptoms to applicable specifications."
