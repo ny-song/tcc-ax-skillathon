@@ -56,6 +56,9 @@ five sheets `요약`, `문제-스펙 적용맵`, `우선순위 군집`, `검토-
   review, together with its citation.
 - Derive summary and pattern metrics with formulas from the data sheets when
   supported so that reviewer edits flow through to the report.
+- Treat `Recommended ranking change` as advisory only. It cannot automatically
+  update ranking rules, candidate order, reviewer decision, approval status, or
+  final disposition. Require administrator approval before applying it.
 
 ## Evidence-first workflow
 

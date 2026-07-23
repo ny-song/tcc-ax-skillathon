@@ -40,6 +40,10 @@ the data sheets when the workbook tool supports formulas.
   note`, `Ticket link`, and `Review date` are human-maintained feedback fields.
   Keep their cells editable and do not pre-populate an approval.
 - `Approval rate` and `Reoccurrence rate` are numeric percentages, not text.
+- `Recommended ranking change` is advisory only. It cannot automatically
+  update ranking rules, candidate order, reviewer decision, approval status, or
+  final disposition. Require administrator approval before applying any
+  recommended ranking change.
 - Keep full confidential source text out of the workbook unless the user
   explicitly authorizes its inclusion. Store only the minimum evidence excerpt
   needed for review and its citation.
