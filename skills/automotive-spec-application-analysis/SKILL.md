@@ -25,9 +25,44 @@ Accept a Defect symptom as the minimum input. Request only the smallest
 additional details needed to distinguish applicable candidates, such as part,
 vehicle/program, production timing, operating condition, or measurement.
 
+Return `candidate_specifications[]` records with `document_id`, `revision`,
+`section`, `page`, `applicability`, `evidence`, `confidence`, and
+`open_questions`.
+
 Provide an editable Excel grouped report rather than a separate workbook per
 issue. Group repeated issues by their shared symptom, component, condition, or
 candidate criterion, and leave reviewer decisions editable.
+
+## Evidence-first workflow
+
+1. Inventory every PDF by document number and revision; prefer the newest
+   applicable revision and retain older revisions only when the problem date
+   requires them.
+2. Parse the defect symptom into candidate subsystem, component, function,
+   observed behavior, and operating condition. Mark unknown fields instead of
+   inventing values.
+3. Retrieve clauses using symptom terms plus vehicle/program, part/system,
+   revision, and stated-applicability filters.
+4. Rank at most three candidates. Cite document number, revision, section,
+   page, applicability conditions, exclusions, and the matching requirement or
+   test condition.
+5. Compare the observed symptom with the cited requirement. State `supported`,
+   `not supported`, or `insufficient evidence`; never state a final quality
+   disposition.
+6. Ask follow-up questions only when answers would change the top-three ranking
+   or applicability decision.
+7. Cluster repeated defects by shared spec clause, component, or condition
+   before creating the report.
+8. Record human approval, rejection, or hold only as feedback metadata. Treat
+   recurring feedback as a ranking or exception candidate requiring
+   administrator approval.
+
+## Required output checks
+
+Before delivering a result, confirm that every candidate contains a document
+number, revision, section, page, applicability explanation, and quoted or
+paraphrased evidence. If any field is unavailable, label the candidate
+`Insufficient evidence`; do not infer it.
 
 ## References
 

@@ -6,13 +6,13 @@ environment.
 
 | Field | Required | Use |
 |---|---:|---|
-| Document number | Yes | Identify the source and support citations. |
-| Revision | Yes | Select the applicable version. |
-| Effective date | No | Explain superseded versions. |
-| Applicable vehicle/program | When stated | Narrow applicability. |
-| Applicable part/system | When stated | Narrow applicability. |
-| Section and page | Yes | Locate supporting evidence. |
-| Test condition/limit | When present | Compare the symptom with the requirement. |
+| Document number | Yes | Stable citation and duplicate detection |
+| Revision | Yes | Revision-aware applicability |
+| Effective date | No | Explain superseded documents |
+| Applicable vehicle/program | Yes when stated | Narrow candidate set |
+| Applicable part/system | Yes when stated | Narrow candidate set |
+| Section and page | Yes | Evidence citation |
+| Test condition/limit | When present | Compare defect against requirement |
 
 Do not treat an incomplete record as proof of applicability; label the result
-as requiring reviewer confirmation.
+`Insufficient evidence`.
